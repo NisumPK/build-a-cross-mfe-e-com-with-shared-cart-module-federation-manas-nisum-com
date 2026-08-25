@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 79.99,
+    "image": "🎧",
+    "description": "Over-ear wireless headphones with active noise cancellation and 30-hour battery life."
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "price": 129.99,
+    "image": "⌚",
+    "description": "Fitness tracking smartwatch with heart-rate monitor, GPS, and sleep tracking."
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "price": 59.99,
+    "image": "👟",
+    "description": "Lightweight running shoes with breathable mesh upper and cushioned sole."
+  },
+  {
+    "id": 4,
+    "name": "Everyday Backpack",
+    "price": 45.0,
+    "image": "🎒",
+    "description": "Durable everyday backpack with a padded laptop sleeve and water-resistant fabric."
+  },
+  {
+    "id": 5,
+    "name": "Coffee Maker",
+    "price": 89.99,
+    "image": "☕",
+    "description": "Programmable drip coffee maker with a 12-cup capacity and auto shut-off."
+  },
+  {
+    "id": 6,
+    "name": "LED Desk Lamp",
+    "price": 24.99,
+    "image": "💡",
+    "description": "Adjustable LED desk lamp with multiple brightness levels and a USB charging port."
+  },
+  {
+    "id": 7,
+    "name": "Polarized Sunglasses",
+    "price": 19.99,
+    "image": "🕶️",
+    "description": "UV-protection polarized sunglasses with a lightweight, scratch-resistant frame."
+  },
+  {
+    "id": 8,
+    "name": "Insulated Water Bottle",
+    "price": 15.99,
+    "image": "🧴",
+    "description": "Insulated stainless steel water bottle that keeps drinks cold for 24 hours, 750ml."
+  }
+]
